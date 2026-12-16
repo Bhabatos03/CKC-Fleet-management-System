@@ -1859,7 +1859,7 @@ function Trips() {
     setGenerating(true)
     try {
       const { jsPDF } = await import('jspdf')
-      const autoTable = (await import('jspdf-autotable')).default
+      const { autoTable } = await import('jspdf-autotable')
       const doc = new jsPDF({ unit: 'pt', format: 'a4' })
       const pageW = doc.internal.pageSize.getWidth()
       const now = new Date()
@@ -2124,7 +2124,7 @@ const shown = flaggedOnly ? filtered.filter(t => flags[t.id]) : filtered
     setGenerating(true)
     try {
       const { jsPDF } = await import('jspdf')
-      const autoTable = (await import('jspdf-autotable')).default
+      const { autoTable } = await import('jspdf-autotable')
       const doc = new jsPDF({ unit: 'pt', format: 'a4' })
       const pageW = doc.internal.pageSize.getWidth()
       const now = new Date()
@@ -2924,7 +2924,7 @@ function Mileage() {
     setGenerating(true)
     try {
       const { jsPDF } = await import('jspdf')
-      const autoTable = (await import('jspdf-autotable')).default
+      const { autoTable } = await import('jspdf-autotable')
       const doc = new jsPDF({ unit: 'pt', format: 'a4' })
       const pageW = doc.internal.pageSize.getWidth()
       const now = new Date()
@@ -3287,7 +3287,7 @@ function Reports() {
     setGenerating(true)
     try {
       const { jsPDF } = await import('jspdf')
-      const autoTable = (await import('jspdf-autotable')).default
+      const { autoTable } = await import('jspdf-autotable')
       const doc = new jsPDF({ unit: 'pt', format: 'a4' })
       const pageW = doc.internal.pageSize.getWidth()
       const now = new Date()
@@ -3638,7 +3638,7 @@ function GatePassFormDialog({ open, onOpenChange, onCreated, isAdmin }) {
 }
 const generateGatePassPDF = async (gp) => {
   const { jsPDF } = await import('jspdf')
-  const autoTable = (await import('jspdf-autotable')).default
+  const { autoTable } = await import('jspdf-autotable')
   const doc = new jsPDF({ unit: 'pt', format: 'a4' })
   const pageW = doc.internal.pageSize.getWidth()
 
@@ -4824,7 +4824,7 @@ function TenantDialog({ open, onOpenChange, onCreated, meters }) {
 
 const generateTenantBillPDF = async (bill) => {
   const { jsPDF } = await import('jspdf')
-  const autoTable = (await import('jspdf-autotable')).default
+  const { autoTable } = await import('jspdf-autotable')
   const doc = new jsPDF({ unit: 'pt', format: 'a4' })
   const pageW = doc.internal.pageSize.getWidth()
 
